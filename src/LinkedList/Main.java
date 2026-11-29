@@ -8,8 +8,6 @@ public class Main {
     public static void main(String[] args) {
         Solution solution = new Solution();
 
-        // --- Пункты 4 и 5: воспроизведение Example 1, 2 и 3 с помощью своего ListNode ---
-
         // Example 1: list1 = [1, 2, 4], list2 = [1, 3, 4] -> [1, 1, 2, 3, 4, 4]
         ListNode ex1List1 = new ListNode(1, new ListNode(2, new ListNode(4)));
         ListNode ex1List2 = new ListNode(1, new ListNode(3, new ListNode(4)));
@@ -31,7 +29,6 @@ public class Main {
         System.out.print("Example 3: ");
         printList(res3);
 
-        // --- Пункт 7: решение с помощью стандартного LinkedList и класса Collections ---
         LinkedList<Integer> stdList1 = new LinkedList<>(List.of(1, 2, 4));
         LinkedList<Integer> stdList2 = new LinkedList<>(List.of(1, 3, 4));
 
